@@ -1,0 +1,12 @@
+PANDUAN SINGKAT PUBLIKASI
+
+1. Buat repository baru di GitHub dengan nama portal-pameran-buku dan pilih Public.
+2. Upload seluruh isi folder proyek ini (index.html, style.css, script.js, README.md).
+3. Buat minimal 5 commit terpisah yang mencerminkan perubahan nyata. Jika memakai upload web GitHub, lakukan beberapa tahap perubahan/commit, bukan hanya satu commit.
+4. Buka Settings > Pages.
+5. Pada Build and deployment pilih Deploy from a branch.
+6. Pilih branch main dan folder /(root), lalu Save.
+7. Tunggu proses publikasi, salin URL Pages yang diberikan GitHub.
+8. Edit README.md: ganti placeholder URL repository dan GitHub Pages dengan URL sebenarnya.
+
+Catatan: kredensial demo peserta@ruangbaca.id / baca2026.
